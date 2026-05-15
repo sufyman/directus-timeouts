@@ -1,0 +1,45 @@
+{
+  "name": "directus-timeouts",
+  "version": "0.1.0",
+  "description": "Opinionated timeout tiers, retry, and exponential backoff helpers for Directus. Drop into the SDK or any fetch/axios client to stop random 30s hangs.",
+  "keywords": [
+    "directus",
+    "directus-sdk",
+    "timeout",
+    "retry",
+    "backoff",
+    "fetch",
+    "axios",
+    "resilience"
+  ],
+  "license": "MIT",
+  "author": "Sufyan Osamah",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sufyman/directus-timeouts"
+  },
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
